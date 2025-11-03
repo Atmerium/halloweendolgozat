@@ -4,6 +4,7 @@ import Locations from './Address'
 import 'bootstrap/dist/css/bootstrap.css';
 import './App.css'
 import Summary from './Summary';
+import Footer from './Footer';
 
 function App() {
   const [locatons, setLocations] = useState<LocationProps[]>([]);
@@ -77,6 +78,7 @@ function App() {
         </div>
       )) : <p>Nincsenek elérhető helyek.</p>}
     </div>
+    <Footer/>
     </>
   );
 }
